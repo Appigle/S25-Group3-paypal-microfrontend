@@ -1,0 +1,11 @@
+fastapi[standard]
+python-dotenv
+paypal-server-sdk==0.6.1
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-instrumentation-fastapi
+opentelemetry-instrumentation-logging
+opentelemetry-exporter-otlp-proto-http
+opentelemetry-exporter-otlp-proto-grpc
+opentelemetry-resource-detector
+opentelemetry-semantic-conventions
